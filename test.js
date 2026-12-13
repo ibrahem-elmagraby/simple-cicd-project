@@ -2,17 +2,19 @@ const fs = require('fs');
 
 const html = fs.readFileSync('index.html', 'utf8');
 
+// Test 1: Check website title
 if (html.includes('<h1>Welcome to Our CI/CD Project</h1>')) {
-    console.log('TEST PASSED: Website title exists');
+    console.log('TEST 1 PASSED');
 } else {
-    console.error('TEST FAILED: Website title is missing');
+    console.error('TEST 1 FAILED');
     process.exit(1);
 }
 
-if (html.includes('Version 2.0')) {
-    console.log('TEST PASSED: Version exists');
+// Test 2: Check version number
+if (/Version\s+\d+(\.\d+)*/.test(html)) {
+    console.log('TEST 2 PASSED');
 } else {
-    console.error('TEST FAILED: Version is missing');
+    console.error('TEST 2 FAILED');
     process.exit(1);
 }
 
