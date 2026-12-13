@@ -9,7 +9,7 @@ if (html.includes('<h1>Welcome to Our CI/CD Project</h1>')) {
     process.exit(1);
 }
 
-if (html.includes('Version 1.0')) {
+if (html.includes('Version 2.0')) {
     console.log('TEST PASSED: Version exists');
 } else {
     console.error('TEST FAILED: Version is missing');
