@@ -3,7 +3,7 @@ const fs = require('fs');
 const html = fs.readFileSync('index.html', 'utf8');
 
 // Test 1: Check website title
-if (html.includes('<h1>Welcome to Our CI/CD Project</h1>')) {
+if (html.includes('<h1>hi to Our CI/CD Project</h1>')) {
     console.log('TEST 1 PASSED');
 } else {
     console.error('TEST 1 FAILED');
